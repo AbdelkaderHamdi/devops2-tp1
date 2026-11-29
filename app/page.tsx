@@ -50,10 +50,11 @@ export default function Home() {
       <header className="hero">
         <div className="container">
           <div>
-            <div className="eyebrow">Plateforme de questionnaires · Site fictif</div>
-            <h1>Créez, partagez et analysez vos questionnaires</h1>
+            <div className="eyebrow">Création de questionnaires · Site fictif</div>
+            <h1>Votre questionnaire prêt en 5 minutes</h1>
             <p className="lead">
-              Quizzo vous aide à concevoir des quiz en quelques minutes et à suivre les résultats en temps réel.
+              Quizzo vous accompagne de la première question à la publication : composez vos questionnaires,
+              diffusez-les et analysez les réponses au même endroit.
             </p>
             <div className="hero-actions">
               <a className="btn btn-primary" href="#commencer">Créer un questionnaire</a>
